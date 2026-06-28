@@ -1,0 +1,99 @@
+# ==============================================================================
+# 1. FRONTEND (React / Vite / Node.js)
+# ==============================================================================
+# Dépendances
+node_modules/
+/jspm_packages/
+
+# Dossiers de build (Production)
+/dist/
+/build/
+/out/
+
+# Logs Node
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Fichiers de configuration locale / Secrets Frontend
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Éléments de diagnostic Vite/Frameworks
+.vite/
+.nuxt/
+.next/
+
+
+# ==============================================================================
+# 2. BACKEND & APPRENTISSAGE AUTOMATIQUE (Python / FastAPI / ML)
+# ==============================================================================
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environnements Virtuels locaux (NE JAMAIS PUSHER SUR GITHUB)
+.venv/
+venv/
+ENV/
+env/
+/env/
+/venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Secrets Backend
+.env
+
+# Tests et Couverture de code
+.pytest_cache/
+.coverage
+.htmlcov/
+htmlcov/
+.spyderproject
+.spyder-py3
+
+
+# ==============================================================================
+# 3. GESTION DES DONNÉES ET DES MODÈLES (Data Science)
+# ==============================================================================
+# Fichiers d'archives lourds (Extractions ChEMBL brutes compressées)
+*.zip
+*.tar.gz
+*.gz
+*.7z
+*.rar
+
+# [NOTE SCIENTIFIQUE] : Si vos fichiers de données brutes ou vos modèles finaux 
+# dépassent 50 Mo, il est recommandé de décommenter les lignes ci-dessous et d'utiliser 
+# plutôt Git LFS (Large File Storage). Cependant, si vous souhaitez que vos profs puissent 
+# cloner et exécuter directement l'application avec vos graphiques EDA et le modèle déjà prêt, 
+# laissez ces fichiers s'ajouter normalement.
+#
+# *.csv
+# *.pkl
+# *.joblib
+
+
+# ==============================================================================
+# 4. SYSTÈME D'EXPLOITATION & IDES (Windows, macOS, VS Code...)
+# ==============================================================================
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dossiers de configuration des éditeurs de code
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

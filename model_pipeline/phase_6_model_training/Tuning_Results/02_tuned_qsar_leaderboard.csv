@@ -1,0 +1,8 @@
+Model,Tuned_Q2 (CV),Tuned_R2_ext,Tuned_RMSE,Tuned_MAE,Best_Params
+LGBMRegressor,0.6325485919800264,0.5898773012168618,0.6530991958504843,0.4970471472647087,"{'subsample': 0.7, 'reg_lambda': 10.0, 'reg_alpha': 0.1, 'num_leaves': 31, 'n_estimators': 1000, 'min_child_samples': 30, 'max_depth': 10, 'learning_rate': 0.05, 'colsample_bytree': 1.0}"
+XGBRegressor,0.6327188698934053,0.583754872759968,0.657955962601998,0.5012920888352277,"{'subsample': 0.7, 'reg_lambda': 0.1, 'reg_alpha': 1, 'n_estimators': 200, 'min_child_weight': 1, 'max_depth': 7, 'learning_rate': 0.05, 'gamma': 0, 'colsample_bytree': 0.8}"
+ExtraTreesRegressor,0.6506410033779545,0.5642343631829267,0.6732071746538945,0.5126787242227272,"{'n_estimators': 500, 'min_samples_split': 5, 'min_samples_leaf': 2, 'max_features': 1.0, 'max_depth': 50, 'bootstrap': False}"
+SVR,0.63638037346856,0.5516180709925584,0.6828829920409163,0.5237724484506276,"{'kernel': 'rbf', 'gamma': 0.01, 'epsilon': 0.01, 'degree': 2, 'C': 1000}"
+RandomForestRegressor,0.6236220915023702,0.5498917517051201,0.6841963161121238,0.5267128437022893,"{'n_estimators': 200, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': None, 'bootstrap': False}"
+HistGradientBoostingRegressor,0.6234102833584468,0.5495146452454617,0.6844828703266346,0.5246314242603025,"{'min_samples_leaf': 10, 'max_leaf_nodes': 63, 'max_iter': 500, 'max_depth': 5, 'learning_rate': 0.05, 'l2_regularization': 0.0}"
+NuSVR,0.5990685689965259,0.5048199365032908,0.7176353464647678,0.5384244649189469,"{'nu': 0.5, 'kernel': 'rbf', 'gamma': 'auto', 'degree': 3, 'C': 1}"

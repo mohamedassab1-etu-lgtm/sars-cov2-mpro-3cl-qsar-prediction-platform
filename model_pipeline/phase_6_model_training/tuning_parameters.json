@@ -1,0 +1,922 @@
+{
+    "HistGradientBoostingRegressor": {
+        "learning_rate": [
+            0.01,
+            0.05,
+            0.1,
+            0.2
+        ],
+        "max_iter": [
+            100,
+            200,
+            300,
+            500
+        ],
+        "max_depth": [
+            3,
+            5,
+            7,
+            10,
+            null
+        ],
+        "max_leaf_nodes": [
+            15,
+            31,
+            63,
+            127
+        ],
+        "min_samples_leaf": [
+            10,
+            20,
+            50
+        ],
+        "l2_regularization": [
+            0.0,
+            0.1,
+            1.0,
+            10.0
+        ]
+    },
+    "NuSVR": {
+        "nu": [
+            0.25,
+            0.5,
+            0.75
+        ],
+        "C": [
+            0.1,
+            1,
+            10,
+            100
+        ],
+        "kernel": [
+            "linear",
+            "poly",
+            "rbf",
+            "sigmoid"
+        ],
+        "gamma": [
+            "scale",
+            "auto",
+            0.1,
+            0.01,
+            0.001
+        ],
+        "degree": [
+            2,
+            3,
+            4
+        ]
+    },
+    "LGBMRegressor": {
+        "learning_rate": [
+            0.01,
+            0.05,
+            0.1
+        ],
+        "n_estimators": [
+            100,
+            200,
+            500,
+            1000
+        ],
+        "num_leaves": [
+            20,
+            31,
+            50,
+            100
+        ],
+        "max_depth": [
+            -1,
+            5,
+            10,
+            15
+        ],
+        "min_child_samples": [
+            10,
+            20,
+            30
+        ],
+        "subsample": [
+            0.7,
+            0.8,
+            0.9,
+            1.0
+        ],
+        "colsample_bytree": [
+            0.7,
+            0.8,
+            0.9,
+            1.0
+        ],
+        "reg_alpha": [
+            0.0,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "reg_lambda": [
+            0.0,
+            0.1,
+            1.0,
+            10.0
+        ]
+    },
+    "SVR": {
+        "C": [
+            0.1,
+            1,
+            10,
+            100,
+            1000
+        ],
+        "gamma": [
+            "scale",
+            "auto",
+            0.1,
+            0.01,
+            0.001
+        ],
+        "kernel": [
+            "linear",
+            "poly",
+            "rbf",
+            "sigmoid"
+        ],
+        "epsilon": [
+            0.01,
+            0.1,
+            0.2,
+            0.5
+        ],
+        "degree": [
+            2,
+            3,
+            4
+        ]
+    },
+    "ExtraTreesRegressor": {
+        "n_estimators": [
+            100,
+            200,
+            300,
+            500
+        ],
+        "max_depth": [
+            null,
+            10,
+            20,
+            30,
+            50
+        ],
+        "min_samples_split": [
+            2,
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            4
+        ],
+        "max_features": [
+            1.0,
+            "sqrt",
+            "log2"
+        ],
+        "bootstrap": [
+            true,
+            false
+        ]
+    },
+    "RandomForestRegressor": {
+        "n_estimators": [
+            100,
+            200,
+            300,
+            500
+        ],
+        "max_depth": [
+            null,
+            10,
+            20,
+            30,
+            50
+        ],
+        "min_samples_split": [
+            2,
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            4
+        ],
+        "max_features": [
+            1.0,
+            "sqrt",
+            "log2"
+        ],
+        "bootstrap": [
+            true,
+            false
+        ]
+    },
+    "XGBRegressor": {
+        "learning_rate": [
+            0.01,
+            0.05,
+            0.1,
+            0.2
+        ],
+        "n_estimators": [
+            100,
+            200,
+            500,
+            1000
+        ],
+        "max_depth": [
+            3,
+            5,
+            7,
+            10
+        ],
+        "min_child_weight": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "subsample": [
+            0.6,
+            0.7,
+            0.8,
+            1.0
+        ],
+        "colsample_bytree": [
+            0.6,
+            0.7,
+            0.8,
+            1.0
+        ],
+        "gamma": [
+            0,
+            0.1,
+            0.2,
+            0.3
+        ],
+        "reg_alpha": [
+            0,
+            0.01,
+            0.1,
+            1
+        ],
+        "reg_lambda": [
+            0,
+            0.01,
+            0.1,
+            1
+        ]
+    },
+    "KNeighborsRegressor": {
+        "n_neighbors": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            15
+        ],
+        "weights": [
+            "uniform",
+            "distance"
+        ],
+        "algorithm": [
+            "auto",
+            "ball_tree",
+            "kd_tree",
+            "brute"
+        ],
+        "p": [
+            1,
+            2
+        ]
+    },
+    "GradientBoostingRegressor": {
+        "n_estimators": [
+            100,
+            200,
+            300,
+            500
+        ],
+        "learning_rate": [
+            0.01,
+            0.05,
+            0.1,
+            0.2
+        ],
+        "max_depth": [
+            3,
+            5,
+            7,
+            9
+        ],
+        "min_samples_split": [
+            2,
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            4
+        ],
+        "subsample": [
+            0.7,
+            0.8,
+            0.9,
+            1.0
+        ],
+        "max_features": [
+            null,
+            "sqrt",
+            "log2"
+        ]
+    },
+    "BaggingRegressor": {
+        "n_estimators": [
+            10,
+            50,
+            100,
+            200
+        ],
+        "max_samples": [
+            0.5,
+            0.7,
+            0.9,
+            1.0
+        ],
+        "max_features": [
+            0.5,
+            0.7,
+            0.9,
+            1.0
+        ],
+        "bootstrap": [
+            true,
+            false
+        ],
+        "bootstrap_features": [
+            true,
+            false
+        ]
+    },
+    "ElasticNetCV": {
+        "l1_ratio": [
+            0.1,
+            0.5,
+            0.7,
+            0.9,
+            0.95,
+            0.99,
+            1.0
+        ],
+        "eps": [
+            0.001,
+            0.0001
+        ],
+        "n_alphas": [
+            100,
+            200
+        ],
+        "cv": [
+            5,
+            10
+        ]
+    },
+    "LassoCV": {
+        "eps": [
+            0.001,
+            0.0001
+        ],
+        "n_alphas": [
+            100,
+            200
+        ],
+        "cv": [
+            5,
+            10
+        ]
+    },
+    "BayesianRidge": {
+        "n_iter": [
+            300,
+            500,
+            1000
+        ],
+        "alpha_1": [
+            1e-6,
+            1e-5,
+            1e-4
+        ],
+        "alpha_2": [
+            1e-6,
+            1e-5,
+            1e-4
+        ],
+        "lambda_1": [
+            1e-6,
+            1e-5,
+            1e-4
+        ],
+        "lambda_2": [
+            1e-6,
+            1e-5,
+            1e-4
+        ]
+    },
+    "MLPRegressor": {
+        "hidden_layer_sizes": [
+            [
+                50
+            ],
+            [
+                100
+            ],
+            [
+                50,
+                50
+            ],
+            [
+                100,
+                50
+            ],
+            [
+                100,
+                100
+            ]
+        ],
+        "activation": [
+            "identity",
+            "logistic",
+            "tanh",
+            "relu"
+        ],
+        "solver": [
+            "lbfgs",
+            "sgd",
+            "adam"
+        ],
+        "alpha": [
+            0.0001,
+            0.001,
+            0.01,
+            0.1
+        ],
+        "learning_rate": [
+            "constant",
+            "invscaling",
+            "adaptive"
+        ],
+        "max_iter": [
+            200,
+            500,
+            1000
+        ]
+    },
+    "LassoLarsCV": {
+        "max_iter": [
+            500,
+            1000,
+            2000
+        ],
+        "cv": [
+            5,
+            10
+        ],
+        "normalize": [
+            true,
+            false
+        ]
+    },
+    "RidgeCV": {
+        "alphas": [
+            [
+                0.1,
+                1.0,
+                10.0,
+                100.0
+            ],
+            [
+                0.01,
+                0.1,
+                1.0,
+                10.0
+            ]
+        ],
+        "cv": [
+            5,
+            10,
+            null
+        ]
+    },
+    "LassoLarsIC": {
+        "criterion": [
+            "aic",
+            "bic"
+        ],
+        "normalize": [
+            true,
+            false
+        ]
+    },
+    "PoissonRegressor": {
+        "alpha": [
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "solver": [
+            "lbfgs",
+            "newton-cholesky"
+        ]
+    },
+    "SGDRegressor": {
+        "loss": [
+            "squared_error",
+            "huber",
+            "epsilon_insensitive",
+            "squared_epsilon_insensitive"
+        ],
+        "penalty": [
+            "l2",
+            "l1",
+            "elasticnet",
+            null
+        ],
+        "alpha": [
+            0.0001,
+            0.001,
+            0.01,
+            0.1
+        ],
+        "l1_ratio": [
+            0.15,
+            0.5,
+            0.85
+        ],
+        "learning_rate": [
+            "constant",
+            "optimal",
+            "invscaling",
+            "adaptive"
+        ],
+        "eta0": [
+            0.01,
+            0.1
+        ]
+    },
+    "Ridge": {
+        "alpha": [
+            0.01,
+            0.1,
+            1.0,
+            10.0,
+            100.0
+        ],
+        "solver": [
+            "auto",
+            "svd",
+            "cholesky",
+            "lsqr",
+            "sparse_cg",
+            "sag",
+            "saga"
+        ]
+    },
+    "LinearRegression": {
+        "fit_intercept": [
+            true,
+            false
+        ],
+        "positive": [
+            true,
+            false
+        ]
+    },
+    "TransformedTargetRegressor": {
+        "func": [
+            null
+        ],
+        "inverse_func": [
+            null
+        ]
+    },
+    "LinearSVR": {
+        "epsilon": [
+            0.0,
+            0.01,
+            0.1,
+            0.5
+        ],
+        "C": [
+            0.1,
+            1.0,
+            10.0,
+            100.0
+        ],
+        "loss": [
+            "epsilon_insensitive",
+            "squared_epsilon_insensitive"
+        ],
+        "dual": [
+            "auto",
+            true,
+            false
+        ]
+    },
+    "HuberRegressor": {
+        "epsilon": [
+            1.1,
+            1.35,
+            1.5,
+            2.0
+        ],
+        "alpha": [
+            0.0001,
+            0.001,
+            0.01,
+            0.1,
+            1.0
+        ],
+        "max_iter": [
+            100,
+            300,
+            500
+        ]
+    },
+    "AdaBoostRegressor": {
+        "n_estimators": [
+            50,
+            100,
+            200,
+            500
+        ],
+        "learning_rate": [
+            0.01,
+            0.05,
+            0.1,
+            0.5,
+            1.0
+        ],
+        "loss": [
+            "linear",
+            "square",
+            "exponential"
+        ]
+    },
+    "OrthogonalMatchingPursuit": {
+        "n_nonzero_coefs": [
+            null,
+            5,
+            10,
+            20
+        ],
+        "tol": [
+            null,
+            1e-4,
+            1e-3
+        ]
+    },
+    "OrthogonalMatchingPursuitCV": {
+        "cv": [
+            5,
+            10
+        ],
+        "max_iter": [
+            null,
+            10,
+            50,
+            100
+        ]
+    },
+    "KernelRidge": {
+        "alpha": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "kernel": [
+            "linear",
+            "poly",
+            "rbf",
+            "sigmoid"
+        ],
+        "degree": [
+            2,
+            3,
+            4
+        ],
+        "gamma": [
+            null,
+            0.01,
+            0.1,
+            1.0
+        ]
+    },
+    "LarsCV": {
+        "max_iter": [
+            500,
+            1000,
+            2000
+        ],
+        "cv": [
+            5,
+            10
+        ]
+    },
+    "DecisionTreeRegressor": {
+        "criterion": [
+            "squared_error",
+            "friedman_mse",
+            "absolute_error",
+            "poisson"
+        ],
+        "max_depth": [
+            null,
+            5,
+            10,
+            20,
+            50
+        ],
+        "min_samples_split": [
+            2,
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            4
+        ],
+        "max_features": [
+            null,
+            "sqrt",
+            "log2"
+        ]
+    },
+    "ExtraTreeRegressor": {
+        "criterion": [
+            "squared_error",
+            "friedman_mse",
+            "absolute_error",
+            "poisson"
+        ],
+        "max_depth": [
+            null,
+            5,
+            10,
+            20,
+            50
+        ],
+        "min_samples_split": [
+            2,
+            5,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            4
+        ],
+        "max_features": [
+            "auto",
+            "sqrt",
+            "log2"
+        ]
+    },
+    "ElasticNet": {
+        "alpha": [
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "l1_ratio": [
+            0.1,
+            0.3,
+            0.5,
+            0.7,
+            0.9
+        ],
+        "selection": [
+            "cyclic",
+            "random"
+        ]
+    },
+    "DummyRegressor": {
+        "strategy": [
+            "mean",
+            "median",
+            "quantile",
+            "constant"
+        ],
+        "quantile": [
+            0.25,
+            0.5,
+            0.75
+        ]
+    },
+    "Lasso": {
+        "alpha": [
+            0.001,
+            0.01,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "selection": [
+            "cyclic",
+            "random"
+        ]
+    },
+    "LassoLars": {
+        "alpha": [
+            0.001,
+            0.01,
+            0.1,
+            1.0
+        ],
+        "normalize": [
+            true,
+            false
+        ]
+    },
+    "PassiveAggressiveRegressor": {
+        "C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+        ],
+        "loss": [
+            "epsilon_insensitive",
+            "squared_epsilon_insensitive"
+        ],
+        "epsilon": [
+            0.01,
+            0.1,
+            0.5
+        ]
+    },
+    "RANSACRegressor": {
+        "min_samples": [
+            null,
+            0.25,
+            0.5,
+            0.75
+        ],
+        "max_trials": [
+            50,
+            100,
+            200
+        ],
+        "loss": [
+            "absolute_error",
+            "squared_error"
+        ]
+    },
+    "GaussianProcessRegressor": {
+        "alpha": [
+            1e-10,
+            1e-5,
+            1e-2,
+            0.1
+        ],
+        "n_restarts_optimizer": [
+            0,
+            2,
+            5,
+            10
+        ],
+        "normalize_y": [
+            true,
+            false
+        ]
+    },
+    "Lars": {
+        "n_nonzero_coefs": [
+            500,
+            1000, Infinity
+        ],
+        "normalize": [
+            true,
+            false
+        ]
+    }
+}
