@@ -5,7 +5,7 @@ from phase_4_molecular_vectorization import pipeline_4 as p4
 from phase_5_dataset_engineering import pipeline_5 as p5
 from phase_6_model_training import pipeline_6 as p6
 from phase_7_robust_model_validation import pipeline_7 as p7
-from phase_8_production_deployment import main
+from app import main
 
 def run():
     print("Starting Model Pipeline...\n\n")
